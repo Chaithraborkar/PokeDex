@@ -6,7 +6,7 @@ PokeDex displays all the Pokemon and their details from the REST API, built usin
 
 - Clean architecture.
 - Supports Dark and Light Mode.
-- Displays all the Pokemon available on the [REST API](https://github.com/prasidhanchan/pokedex-api).
+- Displays all the Pokemon available on the REST API.
 - User friendly interactive UI.
 
 ## Screenshots
